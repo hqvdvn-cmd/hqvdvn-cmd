@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="36" viewBox="0 0 176 36" role="img" aria-label="Пилот DeepSWE 4/4 ↗">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .accent-red { fill: #ff7b72; }
+  .dot-violet { fill: #b892ff; }
+  .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .pill-red-bg { fill: #291417; stroke: #63272b; }
+  .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
+  .divider-line { stroke: #252b35; }
+  .grid-dot { fill: #c4a8f8; opacity: 0.12; }
+  .bar-violet { fill: #7448c8; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .accent-red { fill: #cf222e; }
+    .dot-violet { fill: #7448c8; }
+    .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .pill-red-bg { fill: #ffebe9; stroke: #ffaba8; }
+    .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
+    .divider-line { stroke: #d0d7de; }
+    .grid-dot { fill: #7448c8; opacity: 0.12; }
+    .bar-violet { fill: #6236b5; }
+  }
+</style>
+  <rect x="0.5" y="0.5" width="175" height="35" rx="8" class="surface" stroke-width="1"/>
+  <rect x="12" y="17" width="3" height="7" rx="1" class="accent-blue"/><rect x="17" y="13" width="3" height="11" rx="1" class="accent-red"/><rect x="22" y="15" width="3" height="9" rx="1" class="fg-muted"/>
+  <text x="33" y="22.5" class="sans fg" font-size="12.5" font-weight="600">Пилот DeepSWE 4/4 ↗</text>
+</svg>

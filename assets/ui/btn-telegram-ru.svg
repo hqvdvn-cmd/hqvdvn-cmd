@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="36" viewBox="0 0 238 36" role="img" aria-label="Telegram · @ilovemymoggedlife ↗">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .accent-red { fill: #ff7b72; }
+  .dot-violet { fill: #b892ff; }
+  .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .pill-red-bg { fill: #291417; stroke: #63272b; }
+  .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
+  .divider-line { stroke: #252b35; }
+  .grid-dot { fill: #c4a8f8; opacity: 0.12; }
+  .bar-violet { fill: #7448c8; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .accent-red { fill: #cf222e; }
+    .dot-violet { fill: #7448c8; }
+    .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .pill-red-bg { fill: #ffebe9; stroke: #ffaba8; }
+    .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
+    .divider-line { stroke: #d0d7de; }
+    .grid-dot { fill: #7448c8; opacity: 0.12; }
+    .bar-violet { fill: #6236b5; }
+  }
+</style>
+  <rect x="0.5" y="0.5" width="237" height="35" rx="8" class="pill-blue-bg" stroke-width="1"/>
+  <path d="M12.5 17.4l9.8-3.8c.5-.2.9.1.7.8l-1.7 7.9c-.1.5-.5.7-.9.4l-2.6-1.9-1.3 1.2c-.1.1-.3.3-.6.3l.2-2.7 4.9-4.4c.2-.2 0-.3-.3-.1l-6.1 3.8-2.6-.8c-.6-.2-.6-.6.5-.7z" class="accent-blue"/>
+  <text x="33" y="22.5" class="sans accent-blue" font-size="12.5" font-weight="600">Telegram · @ilovemymoggedlife ↗</text>
+</svg>

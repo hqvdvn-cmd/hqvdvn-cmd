@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="28" viewBox="0 0 860 28" role="img" aria-label="01 Active Build">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .accent-red { fill: #ff7b72; }
+  .dot-violet { fill: #b892ff; }
+  .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .pill-red-bg { fill: #291417; stroke: #63272b; }
+  .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
+  .divider-line { stroke: #252b35; }
+  .grid-dot { fill: #c4a8f8; opacity: 0.12; }
+  .bar-violet { fill: #7448c8; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .accent-red { fill: #cf222e; }
+    .dot-violet { fill: #7448c8; }
+    .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .pill-red-bg { fill: #ffebe9; stroke: #ffaba8; }
+    .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
+    .divider-line { stroke: #d0d7de; }
+    .grid-dot { fill: #7448c8; opacity: 0.12; }
+    .bar-violet { fill: #6236b5; }
+  }
+</style>
+  <rect x="0.5" y="4.5" width="28" height="19" rx="5" class="pill-violet-bg" stroke-width="1"/>
+  <text x="14.5" y="17.5" text-anchor="middle" class="mono accent-violet" font-size="10.5" font-weight="700">01</text>
+  <text x="38" y="18" class="mono fg" font-size="11.5" font-weight="700" letter-spacing="1.1">ACTIVE BUILD</text>
+  <line x1="154" y1="14" x2="702" y2="14" class="divider-line" stroke-width="1"/>
+  <text x="860" y="18" text-anchor="end" class="mono fg-muted" font-size="10.5" letter-spacing="0.6">AI CHAT COPILOT · V1</text>
+</svg>

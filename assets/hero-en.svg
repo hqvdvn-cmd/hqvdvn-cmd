@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214" role="img" aria-label="hvvze — Building AIMTHFR v1. AI chat copilot for sexters and offline Docker evals.">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" class="grid-dot"/>
+    </pattern>
+    <radialGradient id="glowViolet" cx="10%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7448c8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7448c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="859" height="213" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .accent-red { fill: #ff7b72; }
+  .dot-violet { fill: #b892ff; }
+  .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .pill-red-bg { fill: #291417; stroke: #63272b; }
+  .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
+  .divider-line { stroke: #252b35; }
+  .grid-dot { fill: #c4a8f8; opacity: 0.12; }
+  .bar-violet { fill: #7448c8; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .accent-red { fill: #cf222e; }
+    .dot-violet { fill: #7448c8; }
+    .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .pill-red-bg { fill: #ffebe9; stroke: #ffaba8; }
+    .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
+    .divider-line { stroke: #d0d7de; }
+    .grid-dot { fill: #7448c8; opacity: 0.12; }
+    .bar-violet { fill: #6236b5; }
+  }
+
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes scan { 0% { transform: translateX(-280px); opacity: 0; } 20% { opacity: 0.9; } 80% { opacity: 0.9; } 100% { transform: translateX(280px); opacity: 0; } }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .blink { animation: blink 1.05s steps(1, end) infinite; }
+    .scan { animation: scan 4.2s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#heroClip)">
+    <rect x="0.5" y="0.5" width="859" height="213" rx="12" class="surface" stroke-width="1"/>
+    <rect x="0" y="0" width="860" height="214" fill="url(#dots)"/>
+    <rect x="0" y="0" width="860" height="214" fill="url(#glowViolet)"/>
+    <rect x="0" y="0" width="860" height="214" fill="url(#glowBlue)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="213" rx="12" fill="none" class="surface" stroke-width="1"/>
+
+  <rect x="28" y="26" width="166" height="24" rx="12" class="pill-violet-bg" stroke-width="1"/>
+  <circle cx="43" cy="38" r="3.5" class="dot-violet pulse"/>
+  <text x="54" y="42" class="mono accent-violet" font-size="11" font-weight="700" letter-spacing="0.5">BUILDING AIMTHFR V1</text>
+
+  <text x="28" y="96" class="sans fg" font-size="38" font-weight="750" letter-spacing="-0.9">hvvze</text>
+  <text x="28" y="130" class="sans fg-sub" font-size="13">AI chat copilot for OnlyFans &amp; Fansly sexters — voice, memory &amp; PPV.</text>
+  <text x="28" y="152" class="sans fg-sub" font-size="13">Offline Docker evals for coding agents and harness routers.</text>
+  <text x="28" y="186" class="mono fg-muted" font-size="11">Workbench: T3 Code  ·  Claude  ·  Gemini  ·  GPT  ·  DeepSeek</text>
+
+  <g>
+    <rect x="544" y="26" width="288" height="162" rx="10" class="surface-deep" stroke-width="1"/>
+    <clipPath id="termClip"><rect x="544" y="26" width="288" height="162" rx="10"/></clipPath>
+    <g clip-path="url(#termClip)">
+      <rect x="544" y="26" width="90" height="2" class="bar-violet scan"/>
+    </g>
+    <line x1="544" y1="54" x2="832" y2="54" class="divider-line" stroke-width="1"/>
+    <circle cx="560" cy="40" r="3.2" class="fg-muted" opacity="0.45"/>
+    <circle cx="572" cy="40" r="3.2" class="fg-muted" opacity="0.45"/>
+    <circle cx="584" cy="40" r="3.2" class="fg-muted" opacity="0.45"/>
+    <text x="598" y="43.5" class="mono fg-muted" font-size="10.5">hvvze --telemetry</text>
+
+    <text x="560" y="80" class="mono fg-muted" font-size="11.5">build</text>
+    <text x="616" y="80" class="mono accent-violet" font-size="11.5" font-weight="700">AIMTHFR (AI Copilot v1)</text>
+
+    <text x="560" y="105" class="mono fg-muted" font-size="11.5">evals</text>
+    <text x="616" y="105" class="mono accent-blue" font-size="11.5" font-weight="600">Codex 4/4</text>
+    <text x="687" y="105" class="mono fg-muted" font-size="11.5">vs</text>
+    <text x="708" y="105" class="mono accent-red" font-size="11.5" font-weight="600">jev 2/4</text>
+
+    <text x="560" y="130" class="mono fg-muted" font-size="11.5">env</text>
+    <text x="616" y="130" class="mono fg" font-size="11.5">T3 Code · multi-agent</text>
+
+    <text x="560" y="155" class="mono fg-muted" font-size="11.5">tg</text>
+    <text x="616" y="155" class="mono accent-blue" font-size="11.5">@ilovemymoggedlife</text>
+    <rect x="560" y="168" width="7" height="10" rx="1" class="bar-violet blink"/>
+  </g>
+</svg>
