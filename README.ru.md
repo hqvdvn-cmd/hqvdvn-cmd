@@ -17,7 +17,7 @@
   <img src="./assets/cards/aimthfr-head-ru.svg" width="100%" alt="AIMTHFR — ИИ-помощник v1 для секстеров">
 </p>
 
-ИИ-помощник для секстеров на OnlyFans и Fansly. Опирается на память фана и стиль конкретной модели в длинных переписках, отрабатывает возражения по цене через Fast Pitch и собирает готовые ответы с PPV-офферами под отправку в один клик.
+ИИ-помощник для секстеров на OnlyFans и Fansly. Опирается на память фана и стиль конкретной модели в длинных переписках, отрабатывает возражения по цене в режиме Solo PPV и собирает готовые ответы с офферами под отправку в один клик.
 
 <p>
   <img src="./assets/media/aimthfr-v1.webp" width="100%" alt="Моушн-демо AIMTHFR v1: память фана, естественные ответы и закрытие PPV на $45 в один клик">
@@ -45,6 +45,21 @@
   <a href="https://github.com/hqvdvn-cmd/astra-jev-benchmark/blob/main/README.ru.md">Репозиторий бенчмарка ↗</a> ·
   <a href="https://github.com/hqvdvn-cmd/astra-jev-benchmark/blob/main/evidence/2026-11-24-deepswe-pilot-10-v1/summary.md">Сводка пилота</a> ·
   <a href="https://github.com/teo-nex/jev-codex-harness">jev-codex-harness</a>
+</p>
+
+<p>
+  <img src="./assets/sections/03-ru.svg" width="100%" alt="03 Open Source и инструменты">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md"><img src="./assets/cards/throne-head-ru.svg" width="100%" alt="throne-sdr-toolkit — Windows CLI без зависимостей для Valve SDR и Throne 1.4.5+"></a>
+</p>
+
+Windows CLI на Node.js 22.13+ ESM без внешних зависимостей: использует встроенные `node:sqlite` и `node:test`. Загружает актуальные подсети Valve Steam Datagram Relay в скомпилированный `.srs`, прогоняет узлы `VLESS` и `Hysteria2` через изолированный `sing-box 1.14+` с привязкой к физическому сетевому адаптеру и записывает проверенные профили split-tunnel напрямую в `Throne 1.4.5+`.
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md">Репозиторий ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/LICENSE">Лицензия MIT</a>
 </p>
 
 ---

@@ -17,7 +17,7 @@
   <img src="./assets/cards/aimthfr-head-en.svg" width="100%" alt="AIMTHFR — AI Chat Copilot v1 for Sexters">
 </p>
 
-AI chat copilot for OnlyFans and Fansly sexters. Tracks fan memory and creator voice across long threads, answers price objections with Fast Pitch, and puts ready-to-send replies and PPV offers one click away.
+AI chat copilot for OnlyFans and Fansly sexters. Tracks fan memory and creator voice across long threads, answers price objections in Solo PPV, and puts ready-to-send replies and paid offers one click away.
 
 <p>
   <img src="./assets/media/aimthfr-v1.webp" width="100%" alt="AIMTHFR v1 editorial motion showcase: reading fan memory, drafting natural lowercase replies, and closing a $45 PPV in one click">
@@ -45,6 +45,21 @@ Over 4 complete pairs (2026-11-24), plain Codex went **4/4** and `jev/auto` went
   <a href="https://github.com/hqvdvn-cmd/astra-jev-benchmark">Benchmark repo ↗</a> ·
   <a href="https://github.com/hqvdvn-cmd/astra-jev-benchmark/blob/main/evidence/2026-11-24-deepswe-pilot-10-v1/summary.md">Pilot summary</a> ·
   <a href="https://github.com/teo-nex/jev-codex-harness">jev-codex-harness</a>
+</p>
+
+<p>
+  <img src="./assets/sections/03-en.svg" width="100%" alt="03 Open Source &amp; Tooling">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit"><img src="./assets/cards/throne-head-en.svg" width="100%" alt="throne-sdr-toolkit — Zero-dependency Windows CLI for Valve SDR bypass and Throne 1.4.5+"></a>
+</p>
+
+Zero-dependency Windows CLI written in Node.js 22.13+ ESM with built-in `node:sqlite` and `node:test`. It fetches Valve Steam Datagram Relay subnets into a compiled `.srs` rule set, benchmarks `VLESS` and `Hysteria2` nodes through an isolated `sing-box 1.14+` process pinned to the physical network adapter, and writes verified split-tunnel profiles into `Throne 1.4.5+`.
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit">Repository ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/LICENSE">MIT License</a>
 </p>
 
 ---
