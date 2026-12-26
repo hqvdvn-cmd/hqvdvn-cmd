@@ -1,0 +1,66 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="860" height="466" viewBox="0 0 860 466" role="img" aria-labelledby="title desc" lang="ru">
+<title id="title">Прогресс проекта  ·  v4.0 → v4.1 → v4.2</title>
+<desc id="desc">Сводные оценки по наборам и сборкам. Медиана ответа снизилась с 14,16 до 4,39 с, а расчётная стоимость в разных прогонах уменьшилась на 40%.</desc>
+<style>
+  svg {color-scheme:dark light;--bg:#101926;--ink:#f4f8ff;--muted:#b3c2d7;--track:#27374b;--stroke:#34465e;--blue:#79b2ff;--teal:#50e0ba;--prior:#93a6c2;--tint:#133733;--gold:#ffbf69}
+  @media (prefers-color-scheme: light) {
+    svg {--bg:#ffffff;--ink:#142238;--muted:#485d76;--track:#e5edf6;--stroke:#d1dce8;--blue:#2667c7;--teal:#007763;--prior:#677d9a;--tint:#e1f6ef;--gold:#a35003}
+  }
+  text {font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="0.5" y="0.5" width="859.000" height="465.000" rx="16" fill="var(--bg)" stroke="var(--stroke)"/>
+<text x="32" y="45" font-size="28" font-weight="700" text-anchor="start" fill="var(--ink)">Прогресс проекта  ·  v4.0 → v4.1 → v4.2</text>
+<text x="32" y="74" font-size="16" font-weight="400" text-anchor="start" fill="var(--muted)">Набор вырос с 76 до 103 тестов. В последнем прогоне пройдено 93,2% тестов.</text>
+<line x1="32" y1="96" x2="828" y2="96" stroke="var(--stroke)" stroke-width="1"/>
+<line x1="440" y1="118" x2="440" y2="440" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">Сводная оценка</text>
+<text x="466" y="135" font-size="21" font-weight="700" text-anchor="start" fill="var(--ink)">Скорость ответа, стоимость и кэш</text>
+<text x="32" y="164" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">v4.0   /   Те же 76 тестов</text>
+<text x="32" y="199" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Сборка 1</text>
+<rect x="105" y="185" width="231.000" height="16.000" rx="4" fill="var(--track)"/>
+<rect x="105" y="185" width="179.718" height="16.000" rx="4" fill="var(--blue)"/>
+<text x="414" y="199" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">77,8%</text>
+<text x="32" y="235" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Сборка 2</text>
+<rect x="105" y="221" width="231.000" height="16.000" rx="4" fill="var(--track)"/>
+<rect x="105" y="221" width="210.903" height="16.000" rx="4" fill="var(--blue)"/>
+<text x="414" y="235" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">91,3%</text>
+<text x="32" y="271" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Сборка 3</text>
+<rect x="105" y="257" width="231.000" height="16.000" rx="4" fill="var(--track)"/>
+<rect x="105" y="257" width="217.833" height="16.000" rx="4" fill="var(--blue)"/>
+<text x="414" y="271" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">94,3%</text>
+<text x="32" y="363" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">v4.1</text>
+<rect x="105" y="349" width="231.000" height="16.000" rx="4" fill="var(--track)"/>
+<rect x="105" y="349" width="201.201" height="16.000" rx="4" fill="var(--prior)"/>
+<text x="414" y="363" font-size="17" font-weight="700" text-anchor="end" fill="var(--ink)">87,1%</text>
+<text x="32" y="399" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">v4.2</text>
+<rect x="105" y="385" width="231.000" height="16.000" rx="4" fill="var(--track)"/>
+<rect x="105" y="385" width="212.520" height="16.000" rx="4" fill="var(--teal)"/>
+<text x="414" y="399" font-size="17" font-weight="700" text-anchor="end" fill="var(--teal)">92,0%</text>
+<line x1="32" y1="294" x2="414" y2="294" stroke="var(--stroke)" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="32" y="320" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">Расширенные наборы   /   сначала 84, затем 103 теста</text>
+<text x="32" y="436" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Только сборки v4.0 используют один и тот же набор тестов.</text>
+<rect x="466" y="153" width="13.000" height="13.000" rx="3" fill="var(--prior)"/>
+<text x="487" y="164" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">v4.1</text>
+<rect x="560" y="153" width="13.000" height="13.000" rx="3" fill="var(--teal)"/>
+<text x="581" y="164" font-size="15" font-weight="600" text-anchor="start" fill="var(--muted)">v4.2</text>
+<text x="466" y="198" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Медиана ответа</text>
+<text x="828" y="198" font-size="16" font-weight="700" text-anchor="end" fill="var(--teal)">3,2× быстрее</text>
+<rect x="466" y="210" width="274.000" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="222" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">14,16 с</text>
+<rect x="466" y="231" width="84.948" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="243" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">4,39 с</text>
+<text x="466" y="283" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Оценка на 100 ответов</text>
+<text x="828" y="283" font-size="16" font-weight="700" text-anchor="end" fill="var(--teal)">на 40% дешевле</text>
+<rect x="466" y="295" width="274.000" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="307" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">$0,27</text>
+<rect x="466" y="316" width="165.090" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="328" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">$0,16</text>
+<text x="466" y="368" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Среднее попадание в KV-кэш</text>
+<text x="828" y="368" font-size="16" font-weight="700" text-anchor="end" fill="var(--teal)">медиана 91,7%</text>
+<rect x="466" y="380" width="181.388" height="12.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="392" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">66,2%</text>
+<rect x="466" y="401" width="223.036" height="12.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="413" font-size="16" font-weight="600" text-anchor="end" fill="var(--teal)">81,4%</text>
+<text x="466" y="436" font-size="15" font-weight="400" text-anchor="start" fill="var(--muted)">Данные о кэше относятся к одиночным ответам.</text>
+</svg>
+

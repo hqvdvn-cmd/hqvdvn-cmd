@@ -36,11 +36,11 @@
 AIMTHFR прошёл **96/103** тестов (93,2%), включая **19/19** на примерах из реальных переписок. Медианное время ответа составило **4,39 с**, доля входных токенов из KV-кэша — **87,9%**, а расчётная стоимость 100 ответов — **$0,16**.
 
 <p>
-  <img src="./assets/media/aimthfr-v42-headline.svg" width="860" alt="Результаты AIMTHFR v4.2 по категориям, от 6/8 сценариев с несколькими репликами до 19/19 примеров из реальных чатов">
+  <img src="./assets/media/aimthfr-v42-headline-ru.svg" width="860" alt="Результаты AIMTHFR v4.2 по категориям, от 6/8 сценариев с несколькими репликами до 19/19 примеров из реальных чатов">
 </p>
 
 <p>
-  <img src="./assets/media/aimthfr-v42-evolution.svg" width="860" alt="С v4.0 до v4.2 число тестов выросло с 76 до 103. Медианное время ответа сократилось с 14,16 с в v4.1 до 4,39 с в v4.2">
+  <img src="./assets/media/aimthfr-v42-evolution-ru.svg" width="860" alt="С v4.0 до v4.2 число тестов выросло с 76 до 103. Медианное время ответа сократилось с 14,16 с в v4.1 до 4,39 с в v4.2">
 </p>
 
 <p>
@@ -79,9 +79,9 @@ AIMTHFR прошёл **96/103** тестов (93,2%), включая **19/19** �
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-status-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-status-light.png">
-    <img src="./assets/media/throne-status-dark.png" width="860" alt="Панель status.html в Throne SDR Toolkit с доступностью узлов и задержкой">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-ui-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-ui-ru-light.png">
+    <img src="./assets/media/throne-ui-ru-dark.png" width="860" alt="Интерфейс Throne SDR Toolkit: меню в системном трее Windows и панель состояния">
   </picture>
 </p>
 

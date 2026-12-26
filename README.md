@@ -79,9 +79,9 @@ This Windows CLI tests `VLESS` and `Hysteria2` nodes and builds split-tunnel pro
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-status-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-status-light.png">
-    <img src="./assets/media/throne-status-dark.png" width="860" alt="Throne SDR Toolkit status.html dashboard showing node availability and latency">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-ui-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-ui-en-light.png">
+    <img src="./assets/media/throne-ui-en-dark.png" width="860" alt="Throne SDR Toolkit Windows tray menu and status dashboard UI">
   </picture>
 </p>
 
