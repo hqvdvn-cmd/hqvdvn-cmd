@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="80" viewBox="0 0 860 80" role="img" aria-label="AIMTHFR Benchmark v4.2">
+  <defs>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="859" height="79" rx="10"/></clipPath>
+  </defs>
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .surface { fill: #10141b; stroke: #252b35; }
+  .surface-deep { fill: #090c11; stroke: #252b35; }
+  .fg { fill: #f3f6fa; }
+  .fg-sub { fill: #a4adb9; }
+  .fg-muted { fill: #7b8491; }
+  .accent-violet { fill: #c4a8f8; }
+  .chat { stroke: #c4a8f8; }
+  .accent-blue { fill: #79c0ff; }
+  .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
+  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
+  .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
+  .divider-line { stroke: #252b35; }
+  .bar-violet { fill: #7448c8; }
+  @media (prefers-color-scheme: light) {
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .surface-deep { fill: #ffffff; stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .fg-sub { fill: #57606a; }
+    .fg-muted { fill: #6e7781; }
+    .accent-violet { fill: #5c33ad; }
+    .chat { stroke: #5c33ad; }
+    .accent-blue { fill: #0969da; }
+    .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
+    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
+    .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
+    .divider-line { stroke: #d0d7de; }
+    .bar-violet { fill: #6236b5; }
+  }
+</style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0.5" y="0.5" width="859" height="79" rx="10" class="surface" stroke-width="1"/>
+    <rect x="1" y="1" width="4" height="78" class="bar-violet"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="79" rx="10" fill="none" class="surface" stroke-width="1"/>
+  <rect x="18" y="14" width="52" height="52" rx="10" class="surface-deep" stroke-width="1"/>
+  <path d="M32 25.5h24a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H42L34 57v-6.5h-2a4 4 0 0 1-4-4v-17a4 4 0 0 1 4-4Z" class="chat" fill="none" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="35" y="39" width="4" height="5" rx="1" class="accent-blue"/>
+  <rect x="42" y="35" width="4" height="9" rx="1" class="accent-blue"/>
+  <rect x="49" y="31" width="4" height="13" rx="1" class="accent-violet"/>
+  <rect x="18" y="14" width="52" height="52" rx="10" fill="none" class="divider-line" stroke-width="1"/>
+  <text x="82" y="34" class="sans fg" font-size="19" font-weight="700">AIMTHFR Benchmark v4.2</text>
+  <text x="842" y="34" text-anchor="end" class="mono fg-muted" font-size="11" letter-spacing="0.4">26 дек 2026 · 6bb00f05</text>
+  <rect x="82" y="43" width="108" height="21" rx="5" class="pill-violet-bg" stroke-width="1"/>
+  <text x="136.0" y="57" text-anchor="middle" class="mono accent-violet" font-size="10.5" font-weight="600">Пройдено 93,2%</text>
+  <rect x="198" y="43" width="146" height="21" rx="5" class="pill-blue-bg" stroke-width="1"/>
+  <text x="271.0" y="57" text-anchor="middle" class="mono accent-blue" font-size="10.5" font-weight="600">19/19 реальных чатов</text>
+  <rect x="352" y="43" width="114" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/>
+  <text x="409.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">5/5 изображений</text>
+  <rect x="474" y="43" width="133" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/>
+  <text x="540.5" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">0 сбоев за 52 хода</text>
+</svg>

@@ -1,7 +1,7 @@
 <p align="right"><a href="./README.md">EN</a> · <b>RU</b></p>
 
 <p align="center">
-  <img src="./assets/hero-ru.svg" width="100%" alt="hvvze — Строю AIMTHFR v1. ИИ-помощник для секстеров на OnlyFans и Fansly и оффлайн Docker-бенчмарки.">
+  <img src="./assets/hero-ru.svg" width="100%" alt="hvvze — Строю AIMTHFR v1. ИИ-помощник для секстеров и оффлайн Docker-бенчмарки.">
 </p>
 
 <p>
@@ -17,7 +17,7 @@
   <img src="./assets/cards/aimthfr-head-ru.svg" width="100%" alt="AIMTHFR — ИИ-помощник v1 для секстеров">
 </p>
 
-ИИ-помощник для секстеров на OnlyFans и Fansly. Опирается на память фана и стиль конкретной модели в длинных переписках, отрабатывает возражения по цене в режиме Solo PPV и собирает готовые ответы с офферами под отправку в один клик.
+ИИ-помощник для секстеров. Опирается на память фана и стиль конкретной модели в длинных переписках, отрабатывает возражения по цене в режиме Solo PPV и собирает готовые ответы с офферами под отправку в один клик.
 
 <p>
   <img src="./assets/media/aimthfr-v1.webp" width="100%" alt="Моушн-демо AIMTHFR v1: память фана, естественные ответы и закрытие PPV на $45 в один клик">
@@ -26,7 +26,27 @@
 <p><a href="https://t.me/ilovemymoggedlife">Написать про AIMTHFR в Telegram ↗</a></p>
 
 <p>
-  <img src="./assets/sections/02-ru.svg" width="100%" alt="02 Бенчмарки">
+  <img src="./assets/sections/02-ru.svg" width="100%" alt="02 Бенчмарки и оценки">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-ru.svg" width="100%" alt="AIMTHFR Benchmark v4.2"></a>
+</p>
+
+AIMTHFR прошёл **96/103** тестов (93,2%), включая **19/19** на примерах из реальных переписок. Медианное время ответа составило **4,39 с**, доля входных токенов из KV-кэша — **87,9%**, а расчётная стоимость 100 ответов — **$0,16**.
+
+<p>
+  <img src="./assets/media/aimthfr-v42-headline.svg" width="860" alt="Результаты AIMTHFR v4.2 по категориям, от 6/8 сценариев с несколькими репликами до 19/19 примеров из реальных чатов">
+</p>
+
+<p>
+  <img src="./assets/media/aimthfr-v42-evolution.svg" width="860" alt="С v4.0 до v4.2 число тестов выросло с 76 до 103. Медианное время ответа сократилось с 14,16 с в v4.1 до 4,39 с в v4.2">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.md">Результаты (EN) ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.ru.md">Результаты (RU)</a> ·
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/metrics.public.json">metrics.public.json</a>
 </p>
 
 <p>
@@ -55,7 +75,15 @@
   <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md"><img src="./assets/cards/throne-head-ru.svg" width="100%" alt="throne-sdr-toolkit — Windows CLI без зависимостей для Valve SDR и Throne 1.4.5+"></a>
 </p>
 
-Windows CLI на Node.js 22.13+ ESM без внешних зависимостей: использует встроенные `node:sqlite` и `node:test`. Загружает актуальные подсети Valve Steam Datagram Relay в скомпилированный `.srs`, прогоняет узлы `VLESS` и `Hysteria2` через изолированный `sing-box 1.14+` с привязкой к физическому сетевому адаптеру и записывает проверенные профили split-tunnel напрямую в `Throne 1.4.5+`.
+Утилита для Windows проверяет узлы `VLESS` и `Hysteria2` и собирает профили для Throne, чтобы трафик Valve SDR шёл напрямую через сетевой адаптер. Команда `doctor` проверяет настройки и подсказывает, как исправить каждую ошибку. Каждый час утилита обновляет `status.html` — статическую панель без внешних зависимостей, где видно, какие узлы отключились и какие снова в сети.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-status-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-status-light.png">
+    <img src="./assets/media/throne-status-dark.png" width="860" alt="Панель status.html в Throne SDR Toolkit с доступностью узлов и задержкой">
+  </picture>
+</p>
 
 <p>
   <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md">Репозиторий ↗</a> ·

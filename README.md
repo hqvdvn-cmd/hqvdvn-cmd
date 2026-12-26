@@ -1,7 +1,7 @@
 <p align="right"><b>EN</b> · <a href="./README.ru.md">RU</a></p>
 
 <p align="center">
-  <img src="./assets/hero-en.svg" width="100%" alt="hvvze — Building AIMTHFR v1. AI chat copilot for OnlyFans and Fansly sexters, and offline Docker evals.">
+  <img src="./assets/hero-en.svg" width="100%" alt="hvvze — Building AIMTHFR v1. AI chat copilot for sexters and offline Docker evals.">
 </p>
 
 <p>
@@ -17,7 +17,7 @@
   <img src="./assets/cards/aimthfr-head-en.svg" width="100%" alt="AIMTHFR — AI Chat Copilot v1 for Sexters">
 </p>
 
-AI chat copilot for OnlyFans and Fansly sexters. Tracks fan memory and creator voice across long threads, answers price objections in Solo PPV, and puts ready-to-send replies and paid offers one click away.
+AI chat copilot for sexters. Tracks fan memory and creator voice across long threads, answers price objections in Solo PPV, and puts ready-to-send replies and paid offers one click away.
 
 <p>
   <img src="./assets/media/aimthfr-v1.webp" width="100%" alt="AIMTHFR v1 editorial motion showcase: reading fan memory, drafting natural lowercase replies, and closing a $45 PPV in one click">
@@ -27,6 +27,26 @@ AI chat copilot for OnlyFans and Fansly sexters. Tracks fan memory and creator v
 
 <p>
   <img src="./assets/sections/02-en.svg" width="100%" alt="02 Benchmarks & Evals">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-en.svg" width="100%" alt="AIMTHFR Benchmark v4.2"></a>
+</p>
+
+AIMTHFR passed **96/103** cases (93.2%), including **19/19** based on real chats. Median reply time was **4.39 s**, the KV-cache supplied **87.9%** of input tokens, and the estimated cost was **$0.16 per 100 turns**.
+
+<p>
+  <img src="./assets/media/aimthfr-v42-headline.svg" width="860" alt="AIMTHFR v4.2 pass rates by category, from 6/8 multi-turn scenarios to 19/19 real chat samples">
+</p>
+
+<p>
+  <img src="./assets/media/aimthfr-v42-evolution.svg" width="860" alt="AIMTHFR v4.0 to v4.2, with the suite growing from 76 to 103 cases and median reply time falling from 14.16 s in v4.1 to 4.39 s in v4.2">
+</p>
+
+<p>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.md">Results (EN) ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.ru.md">Results (RU)</a> ·
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/metrics.public.json">metrics.public.json</a>
 </p>
 
 <p>
@@ -55,7 +75,15 @@ Over 4 complete pairs (2026-11-24), plain Codex went **4/4** and `jev/auto` went
   <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit"><img src="./assets/cards/throne-head-en.svg" width="100%" alt="throne-sdr-toolkit — Zero-dependency Windows CLI for Valve SDR bypass and Throne 1.4.5+"></a>
 </p>
 
-Zero-dependency Windows CLI written in Node.js 22.13+ ESM with built-in `node:sqlite` and `node:test`. It fetches Valve Steam Datagram Relay subnets into a compiled `.srs` rule set, benchmarks `VLESS` and `Hysteria2` nodes through an isolated `sing-box 1.14+` process pinned to the physical network adapter, and writes verified split-tunnel profiles into `Throne 1.4.5+`.
+This Windows CLI tests `VLESS` and `Hysteria2` nodes and builds split-tunnel profiles for Throne so Valve SDR traffic goes directly through the network adapter. Run `doctor` to check the setup and get a fix for each problem. Hourly monitoring tracks outages and recoveries in `status.html`, a static dashboard with no external dependencies.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-status-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-status-light.png">
+    <img src="./assets/media/throne-status-dark.png" width="860" alt="Throne SDR Toolkit status.html dashboard showing node availability and latency">
+  </picture>
+</p>
 
 <p>
   <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit">Repository ↗</a> ·
