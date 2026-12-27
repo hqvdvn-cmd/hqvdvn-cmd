@@ -75,7 +75,7 @@ AIMTHFR прошёл **96/103** тестов (93,2%), включая **19/19** �
   <a href="https://github.com/hqvdvn-cmd/throne-rust/blob/main/README.ru.md"><img src="./assets/cards/throne-head-ru.svg" width="100%" alt="throne-rust — Единый Windows-клиент VPN, трей и CLI на Rust для sing-box 1.14+ и Valve SDR"></a>
 </p>
 
-Единый Windows-клиент VPN, нативный Win32-трей и CLI на Rust (~8 МБ в одном `.exe`) для `sing-box 1.14+`. Поддерживает `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess` и `TUIC`, многослойную маршрутизацию с L3-обходом Valve SDR и Tailscale (`100.64.0.0/10`), раскрывающиеся подписки и группы, режимы `Lite`/`Advanced` на WebView2 с кадрированием фона и изолированный бенчмарк узлов.
+Единый Windows-клиент VPN, нативный Win32-трей и CLI на Rust (~8 МБ в одном `.exe`) для `sing-box 1.14+`. Поддерживает `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess` и `TUIC`, многослойную маршрутизацию с L3-обходом Valve SDR и Tailscale (`100.64.0.0/10`), выбор запущенных Windows-процессов с иконками `.exe`, раскрывающиеся подписки и группы, режимы `Lite`/`Advanced` на WebView2 с кадрированием фона и изолированный бенчмарк узлов.
 
 <p>
   <picture>
