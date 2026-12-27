@@ -72,22 +72,22 @@ Over 4 complete pairs (2026-11-24), plain Codex went **4/4** and `jev/auto` went
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit"><img src="./assets/cards/throne-head-en.svg" width="100%" alt="throne-sdr-toolkit — Zero-dependency Windows CLI for Valve SDR bypass and Throne 1.4.5+"></a>
+  <a href="https://github.com/hqvdvn-cmd/throne-rust"><img src="./assets/cards/throne-head-en.svg" width="100%" alt="throne-rust — Standalone Windows VPN client, tray, and CLI in Rust for sing-box 1.14+ and Valve SDR bypass"></a>
 </p>
 
-This Windows CLI tests `VLESS` and `Hysteria2` nodes and builds split-tunnel profiles for Throne so Valve SDR traffic goes directly through the network adapter. Run `doctor` to check the setup and get a fix for each problem. Hourly monitoring tracks outages and recoveries in `status.html`, a static dashboard with no external dependencies.
+Standalone Windows VPN client, native Win32 tray, and CLI in Rust (~8 MB single `.exe`) for `sing-box 1.14+`. Supports `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess`, and `TUIC`, multi-layer routing with Valve SDR L3 bypass, subscriptions, custom server groups, Lite/Advanced WebView2 UI, and isolated node benchmarking.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-ui-en-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-ui-en-light.png">
-    <img src="./assets/media/throne-ui-en-dark.png" width="860" alt="Throne SDR Toolkit Windows tray menu and status dashboard UI">
+    <img src="./assets/media/throne-ui-en-dark.png" width="860" alt="Throne Rust Windows tray menu and desktop UI">
   </picture>
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit">Repository ↗</a> ·
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/LICENSE">MIT License</a>
+  <a href="https://github.com/hqvdvn-cmd/throne-rust">Repository ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/throne-rust/blob/main/LICENSE">MIT License</a>
 </p>
 
 ---

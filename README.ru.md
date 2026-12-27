@@ -72,22 +72,22 @@ AIMTHFR прошёл **96/103** тестов (93,2%), включая **19/19** �
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md"><img src="./assets/cards/throne-head-ru.svg" width="100%" alt="throne-sdr-toolkit — Windows CLI без зависимостей для Valve SDR и Throne 1.4.5+"></a>
+  <a href="https://github.com/hqvdvn-cmd/throne-rust/blob/main/README.ru.md"><img src="./assets/cards/throne-head-ru.svg" width="100%" alt="throne-rust — Единый Windows-клиент VPN, трей и CLI на Rust для sing-box 1.14+ и Valve SDR"></a>
 </p>
 
-Утилита для Windows проверяет узлы `VLESS` и `Hysteria2` и собирает профили для Throne, чтобы трафик Valve SDR шёл напрямую через сетевой адаптер. Команда `doctor` проверяет настройки и подсказывает, как исправить каждую ошибку. Каждый час утилита обновляет `status.html` — статическую панель без внешних зависимостей, где видно, какие узлы отключились и какие снова в сети.
+Единый Windows-клиент VPN, нативный Win32-трей и CLI на Rust (~8 МБ в одном `.exe`) для `sing-box 1.14+`. Поддерживает `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess` и `TUIC`, многослойную маршрутизацию с L3-обходом Valve SDR, подписки, свои группы серверов, режимы интерфейса `Lite`/`Advanced` на WebView2 и изолированный бенчмарк узлов.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/media/throne-ui-ru-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/media/throne-ui-ru-light.png">
-    <img src="./assets/media/throne-ui-ru-dark.png" width="860" alt="Интерфейс Throne SDR Toolkit: меню в системном трее Windows и панель состояния">
+    <img src="./assets/media/throne-ui-ru-dark.png" width="860" alt="Интерфейс Throne Rust: системный трей Windows и десктопная панель">
   </picture>
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/README.ru.md">Репозиторий ↗</a> ·
-  <a href="https://github.com/hqvdvn-cmd/throne-sdr-toolkit/blob/main/LICENSE">Лицензия MIT</a>
+  <a href="https://github.com/hqvdvn-cmd/throne-rust/blob/main/README.ru.md">Репозиторий ↗</a> ·
+  <a href="https://github.com/hqvdvn-cmd/throne-rust/blob/main/LICENSE">Лицензия MIT</a>
 </p>
 
 ---
