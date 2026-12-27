@@ -1,6 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="80" viewBox="0 0 860 80" role="img" aria-label="throne-sdr-toolkit">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="80" viewBox="0 0 860 80" role="img" aria-label="throne-rust">
   <defs>
     <clipPath id="cardClip"><rect x="0.5" y="0.5" width="859" height="79" rx="10"/></clipPath>
+    <linearGradient id="crest-left" x1="0" y1="0" x2=".67" y2="1">
+      <stop stop-color="#e7dfff"/>
+      <stop offset=".34" stop-color="#b39bff"/>
+      <stop offset=".7" stop-color="#825aff"/>
+      <stop offset="1" stop-color="#492bd1"/>
+    </linearGradient>
+    <linearGradient id="crest-right" x1="1" y1="0" x2=".24" y2=".91">
+      <stop stop-color="#bfaeff"/>
+      <stop offset=".37" stop-color="#8860ff"/>
+      <stop offset=".7" stop-color="#5935dc"/>
+      <stop offset="1" stop-color="#311677"/>
+    </linearGradient>
+    <linearGradient id="crest-fold" x1=".9" y1="0" x2=".32" y2="1">
+      <stop stop-color="#f9f8ff"/>
+      <stop offset=".37" stop-color="#bfbfff"/>
+      <stop offset=".75" stop-color="#7377fe"/>
+      <stop offset="1" stop-color="#5643fb"/>
+    </linearGradient>
+    <linearGradient id="crest-point" x1=".12" y1="0" x2=".68" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".56" stop-color="#e6deff"/>
+      <stop offset="1" stop-color="#9d91ff"/>
+    </linearGradient>
   </defs>
   <style>
   .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -11,21 +34,10 @@
   .fg-sub { fill: #a4adb9; }
   .fg-muted { fill: #7b8491; }
   .accent-violet { fill: #c4a8f8; }
-  .accent-blue { fill: #79c0ff; }
-  .accent-red { fill: #ff7b72; }
-  .accent-green { fill: #56d364; }
-  .stroke-green { stroke: #56d364; }
-  .stroke-blue { stroke: #79c0ff; }
-  .dot-violet { fill: #b892ff; }
   .pill-violet-bg { fill: #1f1733; stroke: #5a3c9e; }
-  .pill-blue-bg { fill: #0f2034; stroke: #244a75; }
-  .pill-red-bg { fill: #291417; stroke: #63272b; }
-  .pill-green-bg { fill: #0f291a; stroke: #236139; }
   .pill-neutral-bg { fill: #161b22; stroke: #2f3640; }
   .divider-line { stroke: #252b35; }
-  .grid-dot { fill: #c4a8f8; opacity: 0.12; }
   .bar-violet { fill: #7448c8; }
-  .bar-green { fill: #2ea043; }
   @media (prefers-color-scheme: light) {
     .surface { fill: #f6f8fa; stroke: #d0d7de; }
     .surface-deep { fill: #ffffff; stroke: #d0d7de; }
@@ -33,37 +45,41 @@
     .fg-sub { fill: #57606a; }
     .fg-muted { fill: #6e7781; }
     .accent-violet { fill: #5c33ad; }
-    .accent-blue { fill: #0969da; }
-    .accent-red { fill: #cf222e; }
-    .accent-green { fill: #1a7f37; }
-    .stroke-green { stroke: #1a7f37; }
-    .stroke-blue { stroke: #0969da; }
-    .dot-violet { fill: #7448c8; }
     .pill-violet-bg { fill: #f3edff; stroke: #c4a8f8; }
-    .pill-blue-bg { fill: #ddf4ff; stroke: #80ccff; }
-    .pill-red-bg { fill: #ffebe9; stroke: #ffaba8; }
-    .pill-green-bg { fill: #dafbe1; stroke: #6fdd8b; }
     .pill-neutral-bg { fill: #ffffff; stroke: #d0d7de; }
     .divider-line { stroke: #d0d7de; }
-    .grid-dot { fill: #7448c8; opacity: 0.12; }
     .bar-violet { fill: #6236b5; }
-    .bar-green { fill: #1a7f37; }
   }
 </style>
   <g clip-path="url(#cardClip)">
     <rect x="0.5" y="0.5" width="859" height="79" rx="10" class="surface" stroke-width="1"/>
-    <rect x="1" y="1" width="4" height="78" class="bar-green"/>
+    <rect x="1" y="1" width="4" height="78" class="bar-violet"/>
   </g>
   <rect x="0.5" y="0.5" width="859" height="79" rx="10" fill="none" class="surface" stroke-width="1"/>
   <rect x="18" y="14" width="52" height="52" rx="10" class="surface-deep" stroke-width="1"/>
-  <path d="M 32 40 H 41 C 45 40 46 30 50 30 H 56" fill="none" class="stroke-green" stroke-width="2" stroke-linecap="round"/>
-  <path d="M 32 40 H 41 C 45 40 46 50 50 50 H 56" fill="none" class="stroke-blue" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="29" cy="40" r="3.2" class="accent-green"/>
-  <circle cx="41" cy="40" r="2.1" class="fg-muted"/>
-  <circle cx="59" cy="30" r="3.2" class="accent-green"/>
-  <circle cx="59" cy="50" r="3.2" class="accent-blue"/>
+  <svg x="25" y="21" width="38" height="38" viewBox="0 0 256 256">
+    <path fill="#342473" stroke="#382180" stroke-width="3" stroke-linejoin="round" d="M8 41 78 66 157 151 193 111 153 126 144 115 182 66 248 41 218 144 128 244 38 144Z"/>
+    <path fill="url(#crest-right)" d="M248 41 218 144 128 244 97 209 193 111 153 126 144 115 182 66Z"/>
+    <path fill="#4721af" d="M248 41 193 111 153 126 144 115 182 66Z"/>
+    <path fill="#b5acff" d="M248 41 183 83 144 115 182 66Z"/>
+    <path fill="url(#crest-left)" d="M8 41 78 66 157 151 128 184 63 111 91 169 128 244 38 144Z"/>
+    <path fill="#6431eb" d="M8 41 63 111 128 184 91 169Z"/>
+    <path fill="#9e70ff" d="M8 41 78 66 157 151 74 84Z"/>
+    <path fill="#efe9ff" d="M8 41 78 66 157 151 75 72Z"/>
+    <path fill="#35207d" d="M63 111 128 184 193 111 128 213Z"/>
+    <path fill="url(#crest-fold)" d="M248 41 218 144 128 244 101 214 193 111Z"/>
+    <path fill="#302181" d="M248 41 218 144 128 244 207 133Z"/>
+    <path fill="#aa90ff" d="M38 144 63 111 101 214Z" opacity=".58"/>
+    <path fill="url(#crest-point)" stroke="#5946c9" stroke-width="4" stroke-linejoin="round" d="M128 13 165 51 128 96 91 51Z"/>
+    <path fill="#8766fc" d="M128 13 165 51 128 96Z"/>
+    <path fill="#fff" d="M128 13 128 55 91 51Z"/>
+  </svg>
   <rect x="18" y="14" width="52" height="52" rx="10" fill="none" class="divider-line" stroke-width="1"/>
-  <text x="82" y="34" class="sans fg" font-size="19" font-weight="700">throne-sdr-toolkit</text>
-  <text x="842" y="34" text-anchor="end" class="mono fg-muted" font-size="11" letter-spacing="0.4">MIT · WINDOWS CLI</text>
-  <rect x="82" y="43" width="114" height="21" rx="5" class="pill-green-bg" stroke-width="1"/><text x="139.0" y="57" text-anchor="middle" class="mono accent-green" font-size="10.5" font-weight="600">Node 22.13+ ESM</text><rect x="204" y="43" width="120" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="264.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">без зависимостей</text><rect x="332" y="43" width="108" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="386.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">Valve SDR .srs</text><rect x="448" y="43" width="108" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="502.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">sing-box 1.14+</text><rect x="564" y="43" width="101" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="614.5" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">Throne 1.4.5+</text>
+  <text x="82" y="34" class="sans fg" font-size="19" font-weight="700">throne-rust</text>
+  <text x="842" y="34" text-anchor="end" class="mono fg-muted" font-size="11" letter-spacing="0.4">MIT · RUST · WINDOWS</text>
+  <rect x="82" y="43" width="84" height="21" rx="5" class="pill-violet-bg" stroke-width="1"/><text x="124.0" y="57" text-anchor="middle" class="mono accent-violet" font-size="10.5" font-weight="600">Rust 1.85+</text>
+  <rect x="174" y="43" width="118" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="233.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">~8 МБ один .exe</text>
+  <rect x="300" y="43" width="156" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="378.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">WebView2 + трей Win32</text>
+  <rect x="464" y="43" width="110" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="519.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">Valve SDR .srs</text>
+  <rect x="582" y="43" width="110" height="21" rx="5" class="pill-neutral-bg" stroke-width="1"/><text x="637.0" y="57" text-anchor="middle" class="mono fg-sub" font-size="10.5" font-weight="600">sing-box 1.14+</text>
 </svg>

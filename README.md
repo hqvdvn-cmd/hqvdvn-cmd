@@ -75,7 +75,7 @@ Over 4 complete pairs (2026-11-24), plain Codex went **4/4** and `jev/auto` went
   <a href="https://github.com/hqvdvn-cmd/throne-rust"><img src="./assets/cards/throne-head-en.svg" width="100%" alt="throne-rust — Standalone Windows VPN client, tray, and CLI in Rust for sing-box 1.14+ and Valve SDR bypass"></a>
 </p>
 
-Standalone Windows VPN client, native Win32 tray, and CLI in Rust (~8 MB single `.exe`) for `sing-box 1.14+`. Supports `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess`, and `TUIC`, multi-layer routing with Valve SDR L3 bypass, subscriptions, custom server groups, Lite/Advanced WebView2 UI, and isolated node benchmarking.
+Standalone Windows VPN client, native Win32 tray, and CLI in Rust (~8 MB single `.exe`) for `sing-box 1.14+`. Supports `VLESS`, `Hysteria2`, `Trojan`, `Shadowsocks`, `VMess`, and `TUIC`, multi-layer routing with Valve SDR L3 + Tailscale (`100.64.0.0/10`) bypass, expandable subscriptions and custom groups, Lite/Advanced WebView2 UI with custom background framing, and isolated node benchmarking.
 
 <p>
   <picture>
