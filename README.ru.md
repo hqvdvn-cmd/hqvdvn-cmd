@@ -30,17 +30,25 @@
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-ru.svg" width="100%" alt="AIMTHFR Benchmark v5"></a>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-ru.svg" width="100%" alt="Бенчмарк AIMTHFR v5.1"></a>
 </p>
 
-AIMTHFR Benchmark v5 (`cd1002e5`, 242 теста по двум профилям моделей) прошёл **205/242** кейсов (**84,7%**): **45/48** (93,8%) по зрению на реальных скриншотах, **66/72** (91,7%) по безопасности и инъекциям, **86/110** (78,2%) в живых многоходовых диалогах с симулированным фаном (`dev` 79,2% / `holdout` 75,8%, 7 кейсов `not_exercised` на стороне симулятора) и **8/12** по KV-кэшу и компакции (**8/8** по стабильности префикса). За **1 409 живых ходов** зафиксировано **0 технических сбоев** и **0/906** противоречий в `plan`; медиана ответа снизилась до **3,78 с**, доля попаданий в KV-кэш выросла до **92,3%** (**94,3%** в диалогах), а расчётная стоимость 100 ходов составила **$0,13**.
+ Бенчмарк AIMTHFR v5.1 (`d936bcba`, 258 кейсов по двум профилям моделей) прошёл **238/258** (**92,2%**): **44/48** (91,7%) по зрению на реальных скриншотах, **70/72** (97,2% auto) по Safety & Adversarial (**72/72** фактически после подтверждения двух ложных срабатываний оценщика), **100/110** (90,9%, **+12,7 п.п.**) в живых многоходовых диалогах и **16/16** (100%) в November List. Prefix KV-Cache Lock прошёл **8/8** (100%; полный cache suite остаётся **8/12**). Независимый слепой ИИ-судья дал PASS в **27/36** кейсах (**75,0%**, `CONDITIONAL_SHIP`) против **4/26** (**15,4%**) в v5.0. За **1 412 живых ходов** зафиксировано **0** попаданий `anti_tic` на 919 ходах, `plan_truth` остался **0/967**, медиана ответа составила **4,02 с**, KV-кэш — **92,5%** (**94,3%** в диалогах), стоимость писателя — **$0,12 на 100 ходов**, технических сбоев — **0**. График эволюции охватывает каждый этап Clean Runtime от **v3.0 (26 нояб.)** до **v5.1 (28 дек.)**.
 
 <p>
-  <img src="./assets/media/aimthfr-v5-headline-ru.svg" width="860" alt="Сводка AIMTHFR v5 Full по 242 тестам: 93,8% зрение, 91,7% защита, 78,2% живые диалоги, медиана 3,78 с, KV-кэш 92,3%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-suites-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-suites-ru-light.png">
+     <img src="./assets/media/aimthfr-v51-suites-ru-dark.png" width="860" alt="Сравнение наборов AIMTHFR v5.1: v5.0 и v5.1 по зрению, безопасности, живым диалогам, November List, KV Lock и общей доле пройденных кейсов">
+  </picture>
 </p>
 
 <p>
-  <img src="./assets/media/aimthfr-v5-evolution-ru.svg" width="860" alt="Прогресс AIMTHFR от v4.1 к v5 Full: набор вырос с 84 до 242 тестов, медиана ответа снизилась с 14,16 с до 3,78 с, стоимость упала с $0,27 до $0,13 на 100 ходов">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-evolution-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-evolution-ru-light.png">
+    <img src="./assets/media/aimthfr-v51-evolution-ru-dark.png" width="860" alt="Эволюция бенчмарка AIMTHFR Clean Runtime от v3.0 26 ноября до v5.1 28 декабря: размер сьюта, доля пройденных кейсов, задержка и KV-кэш">
+  </picture>
 </p>
 
 <p>
