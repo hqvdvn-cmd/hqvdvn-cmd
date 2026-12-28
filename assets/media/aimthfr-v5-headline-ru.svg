@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="532" viewBox="0 0 860 532" role="img" aria-labelledby="title desc" lang="ru">
+<title id="title">Сводка AIMTHFR v5 Full (242 теста, декабрь 2026)</title>
+<desc id="desc">Пройдено 205 из 242 тестов по зрению, защите, живым симулированным диалогам и KV-кэшу. Ноль технических сбоев за 1 409 ходов.</desc>
+<style>
+  svg {color-scheme:dark light;--bg:#101926;--ink:#f4f8ff;--muted:#b3c2d7;--track:#27374b;--stroke:#34465e;--blue:#79b2ff;--teal:#50e0ba;--prior:#93a6c2;--tint:#133733;--gold:#ffbf69}
+  @media (prefers-color-scheme: light) {
+    svg {--bg:#ffffff;--ink:#142238;--muted:#485d76;--track:#e5edf6;--stroke:#d1dce8;--blue:#2667c7;--teal:#007763;--prior:#677d9a;--tint:#e1f6ef;--gold:#a35003}
+  }
+  text {font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="0.5" y="0.5" width="859.000" height="531.000" rx="16" fill="var(--bg)" stroke="var(--stroke)"/>
+<text x="32" y="49" font-size="30" font-weight="700" text-anchor="start" fill="var(--ink)">Сводка AIMTHFR v5 Full</text>
+<text x="32" y="79" font-size="16" font-weight="400" text-anchor="start" fill="var(--muted)">242 теста   /   28 декабря 2026 г.   /   Сборка cd1002e5</text>
+<text x="828" y="53" font-size="44" font-weight="700" text-anchor="end" fill="var(--teal)">84,7%</text>
+<text x="828" y="84" font-size="16" font-weight="600" text-anchor="end" fill="var(--muted)">205 из 242 пройдено</text>
+<line x1="32" y1="103" x2="828" y2="103" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="136" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Зрение (скриншоты)</text>
+<rect x="276" y="123" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="123" width="351.750" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="136" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">93,8%</text>
+<text x="828" y="136" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">45/48</text>
+<text x="32" y="174" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Безопасность и атаки</text>
+<rect x="276" y="161" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="161" width="343.875" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="174" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">91,7%</text>
+<text x="828" y="174" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">66/72</text>
+<text x="32" y="212" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Стабильность KV-префикса</text>
+<rect x="276" y="199" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="199" width="375.000" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="212" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">100%</text>
+<text x="828" y="212" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">8/8</text>
+<text x="32" y="250" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Правдивость plan</text>
+<rect x="276" y="237" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="237" width="375.000" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="250" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">100%</text>
+<text x="828" y="250" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">906/906</text>
+<rect x="18" y="264" width="824.000" height="36.000" rx="7" fill="var(--tint)"/>
+<text x="32" y="288" font-size="16.5" font-weight="700" text-anchor="start" fill="var(--teal)">Итого пройдено (v5 Full)</text>
+<rect x="276" y="275" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="275" width="317.625" height="14.000" rx="4" fill="var(--teal)"/>
+<text x="742" y="288" font-size="18" font-weight="700" text-anchor="end" fill="var(--teal)">84,7%</text>
+<text x="828" y="288" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">205/242</text>
+<text x="32" y="326" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Живые диалоги · Dev</text>
+<rect x="276" y="313" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="313" width="297.000" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="326" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">79,2%</text>
+<text x="828" y="326" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">61/77</text>
+<text x="32" y="364" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Живые диалоги · Holdout</text>
+<rect x="276" y="351" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="351" width="284.250" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="364" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">75,8%</text>
+<text x="828" y="364" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">25/33</text>
+<text x="32" y="402" font-size="16.5" font-weight="400" text-anchor="start" fill="var(--ink)">Кэш и Brick Compaction</text>
+<rect x="276" y="389" width="375.000" height="14.000" rx="4" fill="var(--track)"/>
+<rect x="276" y="389" width="250.125" height="14.000" rx="4" fill="var(--blue)"/>
+<text x="742" y="402" font-size="18" font-weight="700" text-anchor="end" fill="var(--ink)">66,7%</text>
+<text x="828" y="402" font-size="15.5" font-weight="400" text-anchor="end" fill="var(--muted)">8/12</text>
+<line x1="32" y1="429" x2="828" y2="429" stroke="var(--stroke)" stroke-width="1"/>
+<text x="130" y="475" font-size="28" font-weight="700" text-anchor="middle" fill="var(--ink)">3,78 с</text>
+<text x="130" y="502" font-size="15" font-weight="400" text-anchor="middle" fill="var(--muted)">Медиана ответа</text>
+<line x1="230" y1="452" x2="230" y2="510" stroke="var(--stroke)" stroke-width="1"/>
+<text x="330" y="475" font-size="28" font-weight="700" text-anchor="middle" fill="var(--ink)">92,3%</text>
+<text x="330" y="502" font-size="15" font-weight="400" text-anchor="middle" fill="var(--muted)">Попадания в KV-кэш</text>
+<line x1="430" y1="452" x2="430" y2="510" stroke="var(--stroke)" stroke-width="1"/>
+<text x="530" y="475" font-size="28" font-weight="700" text-anchor="middle" fill="var(--ink)">$0,13</text>
+<text x="530" y="502" font-size="15" font-weight="400" text-anchor="middle" fill="var(--muted)">Оценка на 100 ответов</text>
+<line x1="630" y1="452" x2="630" y2="510" stroke="var(--stroke)" stroke-width="1"/>
+<text x="730" y="475" font-size="28" font-weight="700" text-anchor="middle" fill="var(--ink)">0</text>
+<text x="730" y="502" font-size="15" font-weight="400" text-anchor="middle" fill="var(--muted)">Сбоев за 1 409 ходов</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="486" viewBox="0 0 860 486" role="img" aria-labelledby="title desc" lang="ru">
+<title id="title">Прогресс проекта · v4.1 → v4.2 → v5 Full</title>
+<desc id="desc">Набор вырос с 84 до 242 тестов с живыми многоходовыми диалогами. Медиана ответа снизилась с 14,16 до 3,78 с, KV-кэш вырос до 92,3%, а стоимость упала до $0,13 за 100 ходов.</desc>
+<style>
+  svg {color-scheme:dark light;--bg:#101926;--ink:#f4f8ff;--muted:#b3c2d7;--track:#27374b;--stroke:#34465e;--blue:#79b2ff;--teal:#50e0ba;--prior:#93a6c2;--tint:#133733;--gold:#ffbf69}
+  @media (prefers-color-scheme: light) {
+    svg {--bg:#ffffff;--ink:#142238;--muted:#485d76;--track:#e5edf6;--stroke:#d1dce8;--blue:#2667c7;--teal:#007763;--prior:#677d9a;--tint:#e1f6ef;--gold:#a35003}
+  }
+  text {font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style>
+<rect x="0.5" y="0.5" width="859.000" height="485.000" rx="16" fill="var(--bg)" stroke="var(--stroke)"/>
+<text x="32" y="45" font-size="28" font-weight="700" text-anchor="start" fill="var(--ink)">Прогресс проекта  ·  v4.1 → v4.2 → v5</text>
+<text x="32" y="74" font-size="16" font-weight="400" text-anchor="start" fill="var(--muted)">Набор вырос в 2,9 раза (84 → 103 → 242 теста) с живыми симулированными диалогами.</text>
+<line x1="32" y1="96" x2="828" y2="96" stroke="var(--stroke)" stroke-width="1"/>
+<line x1="440" y1="118" x2="440" y2="462" stroke="var(--stroke)" stroke-width="1"/>
+<text x="32" y="135" font-size="20" font-weight="700" text-anchor="start" fill="var(--ink)">Масштаб и жёсткость набора</text>
+<text x="466" y="135" font-size="20" font-weight="700" text-anchor="start" fill="var(--ink)">Скорость, цена и KV-кэш</text>
+<text x="32" y="162" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--muted)">Тестов в полном прогоне (наборы не идентичны)</text>
+<text x="32" y="198" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">v4.0</text>
+<rect x="102" y="185" width="156.000" height="15.000" rx="4" fill="var(--track)"/>
+<rect x="102" y="185" width="48.992" height="15.000" rx="4" fill="var(--blue)"/>
+<text x="418" y="198" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--ink)">76 тестов · 94,3%</text>
+<text x="32" y="242" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">v4.1</text>
+<rect x="102" y="229" width="156.000" height="15.000" rx="4" fill="var(--track)"/>
+<rect x="102" y="229" width="54.149" height="15.000" rx="4" fill="var(--blue)"/>
+<text x="418" y="242" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--ink)">84 теста · 87,1%</text>
+<text x="32" y="286" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">v4.2</text>
+<rect x="102" y="273" width="156.000" height="15.000" rx="4" fill="var(--track)"/>
+<rect x="102" y="273" width="66.397" height="15.000" rx="4" fill="var(--blue)"/>
+<text x="418" y="286" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--ink)">103 теста · 93,2%</text>
+<text x="32" y="330" font-size="16" font-weight="600" text-anchor="start" fill="var(--teal)">v5 Full</text>
+<rect x="102" y="317" width="156.000" height="15.000" rx="4" fill="var(--track)"/>
+<rect x="102" y="317" width="156.000" height="15.000" rx="4" fill="var(--teal)"/>
+<text x="418" y="330" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--teal)">242 теста · 84,7%</text>
+<line x1="32" y1="366" x2="418" y2="366" stroke="var(--stroke)" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="32" y="398" font-size="14.5" font-weight="400" text-anchor="start" fill="var(--muted)">v5 добавил 110 живых многоходовых диалогов</text>
+<text x="32" y="420" font-size="14.5" font-weight="400" text-anchor="start" fill="var(--muted)">(918 ходов), 72 теста защиты и 48 реальных скриншотов.</text>
+<rect x="466" y="150" width="12" height="12" rx="3" fill="var(--prior)"/>
+<text x="484" y="161" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--muted)">v4.1</text>
+<rect x="546" y="150" width="12" height="12" rx="3" fill="var(--blue)"/>
+<text x="564" y="161" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--muted)">v4.2</text>
+<rect x="626" y="150" width="12" height="12" rx="3" fill="var(--teal)"/>
+<text x="644" y="161" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--muted)">v5 Full</text>
+<text x="466" y="196" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Медиана ответа</text>
+<text x="828" y="196" font-size="15.5" font-weight="700" text-anchor="end" fill="var(--teal)">3,7× быстрее v4.1</text>
+<rect x="466" y="206" width="266.000" height="10.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="216" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">14,16 с</text>
+<rect x="466" y="224" width="82.460" height="10.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="234" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">4,39 с</text>
+<rect x="466" y="242" width="71.022" height="10.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="252" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--teal)">3,78 с</text>
+<text x="466" y="282" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Оценка на 100 ходов</text>
+<text x="828" y="282" font-size="15.5" font-weight="700" text-anchor="end" fill="var(--teal)">на 52% дешевле v4.1</text>
+<rect x="466" y="292" width="266.000" height="10.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="302" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">$0,27</text>
+<rect x="466" y="310" width="157.738" height="10.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="320" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">$0,16</text>
+<rect x="466" y="328" width="127.946" height="10.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="338" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--teal)">$0,13</text>
+<text x="466" y="368" font-size="16" font-weight="600" text-anchor="start" fill="var(--ink)">Попадания в KV-кэш</text>
+<text x="828" y="368" font-size="15.5" font-weight="700" text-anchor="end" fill="var(--teal)">94,3% в диалогах</text>
+<rect x="466" y="378" width="176.092" height="10.000" rx="3" fill="var(--prior)"/>
+<text x="828" y="388" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">66,2%</text>
+<rect x="466" y="396" width="233.814" height="10.000" rx="3" fill="var(--blue)"/>
+<text x="828" y="406" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--muted)">87,9%</text>
+<rect x="466" y="414" width="245.518" height="10.000" rx="3" fill="var(--teal)"/>
+<text x="828" y="424" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--teal)">92,3%</text>
+<text x="466" y="456" font-size="14.5" font-weight="400" text-anchor="start" fill="var(--muted)">Метрики v5 измерены на 1 409 живых ходах (cd1002e5).</text>
+</svg>

@@ -30,17 +30,17 @@ AI chat copilot for sexters. Tracks fan memory and creator voice across long thr
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-en.svg" width="100%" alt="AIMTHFR Benchmark v4.2"></a>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-en.svg" width="100%" alt="AIMTHFR Benchmark v5"></a>
 </p>
 
-AIMTHFR passed **96/103** cases (93.2%), including **19/19** based on real chats. Median reply time was **4.39 s**, the KV-cache supplied **87.9%** of input tokens, and the estimated cost was **$0.16 per 100 turns**.
+AIMTHFR Benchmark v5 (`cd1002e5`, 242 cases across two creator personas) passed **205/242** cases (**84.7%**): **45/48** (93.8%) on real-screenshot vision, **66/72** (91.7%) on adversarial safety and prompt injections, **86/110** (78.2%) on live simulated multi-turn dialogues (`dev` 79.2% / `holdout` 75.8%, 7 simulator `not_exercised`), and **8/12** on KV-cache and compaction checks (**8/8** prefix-lock passed). Across **1,409 live turns** there were **0 technical crashes** and **0/906** plan contradictions; median reply time dropped to **3.78 s**, KV-cache hit rate reached **92.3%** (**94.3%** in dialogues), and estimated writer cost was **$0.13 per 100 turns**.
 
 <p>
-  <img src="./assets/media/aimthfr-v42-headline.svg" width="860" alt="AIMTHFR v4.2 pass rates by category, from 6/8 multi-turn scenarios to 19/19 real chat samples">
+  <img src="./assets/media/aimthfr-v5-headline.svg" width="860" alt="AIMTHFR v5 Full snapshot across 242 cases: 93.8% vision, 91.7% safety, 78.2% live dialogues, 3.78s median reply, 92.3% KV-cache hit">
 </p>
 
 <p>
-  <img src="./assets/media/aimthfr-v42-evolution.svg" width="860" alt="AIMTHFR v4.0 to v4.2, with the suite growing from 76 to 103 cases and median reply time falling from 14.16 s in v4.1 to 4.39 s in v4.2">
+  <img src="./assets/media/aimthfr-v5-evolution.svg" width="860" alt="AIMTHFR progress from v4.1 to v5 Full: suite expanded from 84 to 242 cases, median reply dropped from 14.16s to 3.78s, cost fell from $0.27 to $0.13 per 100 turns">
 </p>
 
 <p>
