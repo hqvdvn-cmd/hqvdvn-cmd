@@ -44,22 +44,6 @@ AIMTHFR v5.2 passed **93.5%** of cases on average across three runs of the same 
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-evolution-en-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-evolution-en-light.png">
-    <img src="./assets/media/aimthfr-v52-evolution-en-dark.png" width="860" alt="Across ten versions from v3.0 to v5.2, the pass rate went from 85.4% to 93.5% and the KV-cache hit rate from 88.6% to 92.1%. In v5.2, pass³ was 86.8% and pass@3 was 98.4%.">
-  </picture>
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-matrix-en-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-matrix-en-light.png">
-    <img src="./assets/media/aimthfr-v52-matrix-en-dark.png" width="860" alt="v5.0, v5.1 and v5.2 results. After Layer 4, abrupt toy introductions fell from 7 to 0 and unsolicited biographical details from 0.75% to 0.25% of LIVE replies.">
-  </picture>
-</p>
-
-<p>
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.md">Results (EN) ↗</a> ·
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.ru.md">Results (RU)</a> ·
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/metrics.public.json">metrics.public.json</a>

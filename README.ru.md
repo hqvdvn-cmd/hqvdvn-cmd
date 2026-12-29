@@ -44,22 +44,6 @@
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-evolution-ru-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-evolution-ru-light.png">
-    <img src="./assets/media/aimthfr-v52-evolution-ru-dark.png" width="860" alt="За десять версий от v3.0 до v5.2 доля пройденных кейсов выросла с 85,4% до 93,5%, а попаданий в KV-кэш с 88,6% до 92,1%. В v5.2 pass³ составил 86,8%, pass@3 — 98,4%.">
-  </picture>
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-matrix-ru-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-matrix-ru-light.png">
-    <img src="./assets/media/aimthfr-v52-matrix-ru-dark.png" width="860" alt="Сравнение v5.0, v5.1 и v5.2. После обновления слоя 4 число внезапных упоминаний игрушки снизилось с 7 до 0, доля ответов LIVE с биографическими деталями без запроса — с 0,75% до 0,25%.">
-  </picture>
-</p>
-
-<p>
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.md">Результаты (EN) ↗</a> ·
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/README.ru.md">Результаты (RU)</a> ·
   <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results/blob/main/metrics.public.json">metrics.public.json</a>
