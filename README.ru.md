@@ -30,24 +30,32 @@
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-ru.svg" width="100%" alt="Бенчмарк AIMTHFR v5.1"></a>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-ru.svg" width="100%" alt="Результаты бенчмарка AIMTHFR v5.2, 29 декабря 2026, c66019b3"></a>
 </p>
 
- Бенчмарк AIMTHFR v5.1 (`d936bcba`, 258 кейсов по двум профилям моделей) прошёл **238/258** (**92,2%**): **44/48** (91,7%) по зрению на реальных скриншотах, **70/72** (97,2% auto) по Safety & Adversarial (**72/72** фактически после подтверждения двух ложных срабатываний оценщика), **100/110** (90,9%, **+12,7 п.п.**) в живых многоходовых диалогах и **16/16** (100%) в November List. Prefix KV-Cache Lock прошёл **8/8** (100%; полный cache suite остаётся **8/12**). Независимый слепой ИИ-судья дал PASS в **27/36** кейсах (**75,0%**, `CONDITIONAL_SHIP`) против **4/26** (**15,4%**) в v5.0. За **1 412 живых ходов** зафиксировано **0** попаданий `anti_tic` на 919 ходах, `plan_truth` остался **0/967**, медиана ответа составила **4,02 с**, KV-кэш — **92,5%** (**94,3%** в диалогах), стоимость писателя — **$0,12 на 100 ходов**, технических сбоев — **0**. График эволюции охватывает каждый этап Clean Runtime от **v3.0 (26 нояб.)** до **v5.1 (28 дек.)**.
+На одних и тех же 258 кейсах AIMTHFR v5.2 в среднем прошёл **93,5%** тестов за три прогона. В одном прогоне v5.1 результат составил **92,2%**. Все три раза система прошла **224** кейса, хотя бы раз — **254**. После обновления слоя 4 доля соседних реплик с повтором одной и той же детали обстановки снизилась с **9,34%** до **0,48%**.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-suites-ru-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-suites-ru-light.png">
-     <img src="./assets/media/aimthfr-v51-suites-ru-dark.png" width="860" alt="Сравнение наборов AIMTHFR v5.1: v5.0 и v5.1 по зрению, безопасности, живым диалогам, November List, KV Lock и общей доле пройденных кейсов">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-suites-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-suites-ru-light.png">
+    <img src="./assets/media/aimthfr-v52-suites-ru-dark.png" width="860" alt="Средние результаты v5.2 по наборам. Изображения 97,2%, безопасность 95,4%, диалоги 91,8%, ноябрьские кейсы 100,0%, кэш 75,0%.">
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-evolution-ru-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-evolution-ru-light.png">
-    <img src="./assets/media/aimthfr-v51-evolution-ru-dark.png" width="860" alt="Эволюция бенчмарка AIMTHFR Clean Runtime от v3.0 26 ноября до v5.1 28 декабря: размер сьюта, доля пройденных кейсов, задержка и KV-кэш">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-evolution-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-evolution-ru-light.png">
+    <img src="./assets/media/aimthfr-v52-evolution-ru-dark.png" width="860" alt="За десять версий от v3.0 до v5.2 доля пройденных кейсов выросла с 85,4% до 93,5%, а попаданий в KV-кэш с 88,6% до 92,1%. В v5.2 pass³ составил 86,8%, pass@3 — 98,4%.">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-matrix-ru-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-matrix-ru-light.png">
+    <img src="./assets/media/aimthfr-v52-matrix-ru-dark.png" width="860" alt="Сравнение v5.0, v5.1 и v5.2. После обновления слоя 4 число внезапных упоминаний игрушки снизилось с 7 до 0, доля ответов LIVE с биографическими деталями без запроса — с 0,75% до 0,25%.">
   </picture>
 </p>
 

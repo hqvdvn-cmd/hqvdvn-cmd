@@ -30,24 +30,32 @@ AI chat copilot for sexters. Tracks fan memory and creator voice across long thr
 </p>
 
 <p>
-  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-en.svg" width="100%" alt="AIMTHFR Benchmark v5.1"></a>
+  <a href="https://github.com/hqvdvn-cmd/aimthfr-bench-results"><img src="./assets/cards/aimthfr-bench-head-en.svg" width="100%" alt="AIMTHFR Benchmark v5.2 results, Dec 29, 2026, c66019b3"></a>
 </p>
 
-AIMTHFR Benchmark v5.1 (`d936bcba`, 258 cases across two creator personas) passed **238/258** (**92.2%**): **44/48** (91.7%) on real-screenshot vision, **70/72** (97.2% auto) on Safety & Adversarial (**72/72** actual after confirming two evaluator false positives), **100/110** (90.9%, **+12.7 pp**) on live multi-turn dialogues, and **16/16** (100%) on the November List. Prefix KV-Cache Lock passed **8/8** (100%; the full cache suite remains **8/12**). An independent blind AI judge passed **27/36** cases (**75.0%**, `CONDITIONAL_SHIP`) versus **4/26** (**15.4%**) in v5.0. Across **1,412 live turns**, runtime `anti_tic` hits were **0** across 919 turns, `plan_truth` stayed **0/967**, median reply time was **4.02 s**, KV-cache hit rate **92.5%** (**94.3%** in dialogues), writer cost was **$0.12 per 100 turns**, and there were **0 technical crashes**. The evolution chart below covers every Clean Runtime milestone from **v3.0 (Nov 26)** through **v5.1 (Dec 28)**.
+AIMTHFR v5.2 passed **93.5%** of cases on average across three runs of the same 258 tests, up from **92.2%** in a single v5.1 run. It passed **224** cases in all three runs and **254** at least once. After the Layer 4 update, consecutive replies repeated the same setting detail in **0.48%** of pairs, down from **9.34%**.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-suites-en-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-suites-en-light.png">
-    <img src="./assets/media/aimthfr-v51-suites-en-dark.png" width="860" alt="AIMTHFR v5.1 suite comparison: v5.0 versus v5.1 across vision, safety, live dialogues, November List, KV Lock and overall pass rate">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-suites-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-suites-en-light.png">
+    <img src="./assets/media/aimthfr-v52-suites-en-dark.png" width="860" alt="v5.2 mean pass rates by suite. Vision 97.2%, safety 95.4%, live dialogues 91.8%, November List 100.0%, cache 75.0%.">
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v51-evolution-en-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v51-evolution-en-light.png">
-    <img src="./assets/media/aimthfr-v51-evolution-en-dark.png" width="860" alt="AIMTHFR Clean Runtime benchmark evolution from v3.0 on Nov 26 through v5.1 on Dec 28 across suite size, case pass rate, latency and KV-cache hit rate">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-evolution-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-evolution-en-light.png">
+    <img src="./assets/media/aimthfr-v52-evolution-en-dark.png" width="860" alt="Across ten versions from v3.0 to v5.2, the pass rate went from 85.4% to 93.5% and the KV-cache hit rate from 88.6% to 92.1%. In v5.2, pass³ was 86.8% and pass@3 was 98.4%.">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/media/aimthfr-v52-matrix-en-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/media/aimthfr-v52-matrix-en-light.png">
+    <img src="./assets/media/aimthfr-v52-matrix-en-dark.png" width="860" alt="v5.0, v5.1 and v5.2 results. After Layer 4, abrupt toy introductions fell from 7 to 0 and unsolicited biographical details from 0.75% to 0.25% of LIVE replies.">
   </picture>
 </p>
 
